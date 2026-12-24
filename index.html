@@ -1,1 +1,576 @@
-<h1></macetasdeyeso test </h1>h1>
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style><title>Macetitas de Yeso</title>
+<meta name="description" content="Maceteros artesanales de yeso hechos a mano y fondue de yeso. Pedidos por WhatsApp.">
+
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap">
+<style>
+/* Layout: sticky header, hero, grid of 3 / 2 / 1 product cards, footer. Verde sage, minimalista y artesanal. */
+:root {
+  --bg: hsl(120 20% 98%);
+  --fg: hsl(150 10% 15%);
+  --card: hsl(0 0% 100%);
+  --primary: hsl(152 45% 45%);
+  --primary-fg: hsl(0 0% 100%);
+  --primary-soft: hsl(152 45% 45% / 0.10);
+  --primary-soft-hover: hsl(152 45% 45% / 0.20);
+  --muted: hsl(140 15% 94%);
+  --muted-fg: hsl(150 5% 45%);
+  --border: hsl(140 10% 88%);
+  --hero-a: hsl(152 45% 45% / 0.10);
+  --hero-b: hsl(160 30% 90% / 0.30);
+  --hero-c: hsl(140 20% 93% / 0.20);
+  --header-bg: hsl(120 20% 98% / 0.85);
+  --wa: #25D366;
+  --wa-hover: #1fb855;
+  --shadow: 0 4px 6px -1px rgb(0 0 0 / 0.05), 0 2px 4px -2px rgb(0 0 0 / 0.05);
+  --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.08), 0 4px 6px -4px rgb(0 0 0 / 0.06);
+  --font-body: "DM Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-display: "Plus Jakarta Sans", "DM Sans", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: hsl(150 10% 7%); --fg: hsl(120 10% 95%); --card: hsl(150 10% 10%);
+    --primary: hsl(152 45% 50%); --primary-soft: hsl(152 45% 50% / 0.15); --primary-soft-hover: hsl(152 45% 50% / 0.25);
+    --muted: hsl(150 10% 15%); --muted-fg: hsl(140 5% 60%); --border: hsl(150 10% 20%);
+    --hero-a: hsl(152 45% 50% / 0.12); --hero-b: hsl(160 20% 20% / 0.30); --hero-c: hsl(150 10% 15% / 0.30);
+    --header-bg: hsl(150 10% 7% / 0.85);
+    --shadow: 0 4px 6px -1px rgb(0 0 0 / 0.4); --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.5);
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: hsl(150 10% 7%); --fg: hsl(120 10% 95%); --card: hsl(150 10% 10%);
+  --primary: hsl(152 45% 50%); --primary-soft: hsl(152 45% 50% / 0.15); --primary-soft-hover: hsl(152 45% 50% / 0.25);
+  --muted: hsl(150 10% 15%); --muted-fg: hsl(140 5% 60%); --border: hsl(150 10% 20%);
+  --hero-a: hsl(152 45% 50% / 0.12); --hero-b: hsl(160 20% 20% / 0.30); --hero-c: hsl(150 10% 15% / 0.30);
+  --header-bg: hsl(150 10% 7% / 0.85);
+  --shadow: 0 4px 6px -1px rgb(0 0 0 / 0.4); --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.5);
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); font-family: var(--font-body); font-size: 16px; line-height: 1.5; }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 60; background: var(--bg); }
+a { color: inherit; text-decoration: none; }
+button { font: inherit; cursor: pointer; border: 0; }
+:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
+.wrap { max-width: 1200px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+@media (min-width: 640px) { .wrap { padding-left: max(24px, env(safe-area-inset-left, 0px)); padding-right: max(24px, env(safe-area-inset-right, 0px)); } }
+
+header { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 50; background: var(--header-bg); backdrop-filter: blur(12px); border-bottom: 1px solid var(--border); }
+header .wrap { display: flex; align-items: center; justify-content: space-between; padding-block: 12px; }
+.brand { display: flex; align-items: center; gap: 8px; font-family: var(--font-display); font-weight: 800; font-size: 1.125rem; letter-spacing: -0.01em; }
+.brand svg { color: var(--primary); }
+.wa-btn { position: relative; display: inline-flex; align-items: center; gap: 8px; background: var(--wa); color: #fff; padding: 8px 16px; border-radius: 999px; font-weight: 500; font-size: 0.875rem; transition: background .2s, box-shadow .2s; }
+.wa-btn:hover { background: var(--wa-hover); box-shadow: var(--shadow-lg); }
+.wa-btn .label { display: none; }
+@media (min-width: 640px) { .wa-btn .label { display: inline; } }
+.badge { position: absolute; top: -8px; right: -8px; width: 20px; height: 20px; border-radius: 50%; background: var(--fg); color: var(--bg); font-size: 12px; font-weight: 700; display: flex; align-items: center; justify-content: center; }
+
+.hero { position: relative; overflow: hidden; background: linear-gradient(135deg, var(--hero-a), var(--hero-b), var(--hero-c)); }
+.hero-bg { position: absolute; inset: 0; z-index: 0; }
+.hero-bg img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transform: scale(1.08); transition: opacity 1.4s ease, transform 7s ease-out; }
+.hero-bg img.on { opacity: 1; transform: scale(1); }
+.hero-bg::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, color-mix(in srgb, var(--bg) 62%, transparent), color-mix(in srgb, var(--bg) 74%, transparent)); }
+.hero .wrap { position: relative; z-index: 1; padding-block: 64px; text-align: center; }
+@media (min-width: 640px) { .hero .wrap { padding-block: 96px; } }
+.hero-in { max-width: 42rem; margin: 0 auto; }
+.pill { display: inline-flex; align-items: center; gap: 8px; background: var(--primary-soft); color: var(--primary); padding: 6px 16px; border-radius: 999px; font-size: 0.875rem; font-weight: 500; margin-bottom: 24px; }
+h1 { font-family: var(--font-display); font-weight: 800; letter-spacing: -0.03em; line-height: 1.1; font-size: clamp(2.25rem, 7vw, 3.75rem); margin: 0 0 16px; text-wrap: balance; }
+h1 span { color: var(--primary); }
+.lead { font-size: clamp(1.0625rem, 2.5vw, 1.25rem); color: color-mix(in srgb, var(--fg) 82%, transparent); line-height: 1.6; margin: 0; text-wrap: balance; }
+.perks { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin: 24px 0 0; padding: 0; list-style: none; }
+.perks li { display: inline-flex; align-items: center; gap: 10px; padding: 10px 18px 10px 12px; border-radius: 999px; background: color-mix(in srgb, var(--card) 78%, transparent); border: 1px solid color-mix(in srgb, var(--primary) 35%, transparent); box-shadow: var(--shadow); backdrop-filter: blur(6px); font-weight: 500; font-size: .9375rem; text-align: left; }
+.perks .ic { width: 30px; height: 30px; border-radius: 50%; background: var(--primary); color: var(--primary-fg); display: flex; align-items: center; justify-content: center; flex: none; }
+.perks b { color: var(--primary); font-family: var(--font-display); font-weight: 800; font-size: 1.0625rem; font-variant-numeric: tabular-nums; }
+.cta { display: inline-flex; align-items: center; gap: 8px; margin-top: 32px; background: var(--primary); color: var(--primary-fg); padding: 12px 24px; border-radius: 999px; font-weight: 500; transition: box-shadow .2s, opacity .2s; }
+.cta:hover { box-shadow: var(--shadow-lg); opacity: .94; }
+
+section.catalog .wrap { padding-block: 48px; }
+@media (min-width: 640px) { section.catalog .wrap { padding-block: 64px; } }
+h2 { font-family: var(--font-display); font-weight: 800; letter-spacing: -0.02em; font-size: clamp(1.5rem, 4vw, 1.875rem); margin: 0 0 8px; text-align: center; }
+.sub { text-align: center; color: var(--muted-fg); margin: 0 0 40px; }
+.grid { display: grid; gap: 24px; grid-template-columns: 1fr; }
+@media (min-width: 640px) { .grid { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 1024px) { .grid { grid-template-columns: repeat(3, 1fr); } }
+
+.card { background: var(--card); border-radius: 12px; overflow: hidden; box-shadow: var(--shadow); transition: box-shadow .3s; min-width: 0; }
+.card:hover { box-shadow: var(--shadow-lg); }
+.media { position: relative; aspect-ratio: 1; background: var(--muted); overflow: hidden; }
+.media img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity .5s, transform .5s; }
+.media img.on { opacity: 1; }
+.card:hover .media img { transform: scale(1.05); }
+.nav { position: absolute; top: 50%; transform: translateY(-50%); width: 32px; height: 32px; border-radius: 50%; background: rgb(255 255 255 / .85); color: #1d2a24; display: flex; align-items: center; justify-content: center; opacity: 0; transition: opacity .2s; box-shadow: var(--shadow); }
+.nav.prev { left: 8px; } .nav.next { right: 8px; }
+.card:hover .nav, .nav:focus-visible { opacity: 1; }
+@media (hover: none) { .nav { opacity: 1; } }
+.dots { position: absolute; bottom: 12px; left: 50%; transform: translateX(-50%); display: flex; gap: 6px; }
+.dot { width: 8px; height: 8px; padding: 0; border-radius: 999px; background: rgb(255 255 255 / .6); transition: width .2s, background .2s; }
+.dot.on { width: 16px; background: #fff; }
+.qty-badge { position: absolute; top: 12px; right: 12px; min-width: 28px; height: 28px; border-radius: 50%; background: var(--primary); color: var(--primary-fg); font-weight: 700; font-size: 14px; display: flex; align-items: center; justify-content: center; box-shadow: var(--shadow); }
+.body { padding: 16px; }
+.row { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; margin-bottom: 4px; }
+.row h3 { font-family: var(--font-display); font-weight: 800; font-size: 1.125rem; margin: 0; }
+.price { color: var(--primary); font-weight: 700; font-size: 1.125rem; font-variant-numeric: tabular-nums; }
+.desc { font-size: 0.875rem; color: var(--muted-fg); line-height: 1.6; margin: 0 0 16px; }
+.add { width: 100%; display: flex; align-items: center; justify-content: center; gap: 8px; background: var(--primary-soft); color: var(--primary); padding: 10px; border-radius: 8px; font-weight: 500; font-size: 0.875rem; transition: background .2s; }
+.add:hover { background: var(--primary-soft-hover); }
+.stepper { display: flex; align-items: center; justify-content: space-between; background: var(--primary-soft); border-radius: 8px; padding: 4px 8px; }
+.stepper button { width: 36px; height: 36px; border-radius: 8px; background: transparent; color: var(--primary); display: flex; align-items: center; justify-content: center; transition: background .2s; }
+.stepper button:hover { background: var(--primary-soft-hover); }
+.stepper b { color: var(--primary); }
+
+footer { border-top: 1px solid var(--border); background: var(--muted); }
+footer .wrap { padding-block: 32px; text-align: center; }
+footer .brand { justify-content: center; margin-bottom: 12px; font-size: 1rem; }
+footer p { margin: 0 0 16px; color: var(--muted-fg); font-size: 0.875rem; }
+footer a.link { display: inline-flex; align-items: center; gap: 8px; color: var(--primary); font-size: 0.875rem; }
+
+.float { position: fixed; left: 50%; bottom: calc(24px + env(safe-area-inset-bottom, 0px)); transform: translateX(-50%); z-index: 55; display: none; align-items: center; gap: 8px; background: var(--wa); color: #fff; padding: 14px 24px; border-radius: 999px; font-weight: 500; box-shadow: var(--shadow-lg); white-space: nowrap; }
+.float.show { display: flex; }
+@media (min-width: 640px) { .float.show { display: none; } }
+.toast { position: fixed; left: 50%; top: calc(72px + env(safe-area-inset-top, 0px)); transform: translateX(-50%); z-index: 70; background: var(--fg); color: var(--bg); padding: 10px 18px; border-radius: 10px; font-size: 0.875rem; box-shadow: var(--shadow-lg); max-width: calc(100% - 32px); }
+.overlay { position: fixed; inset: 0; z-index: 80; background: rgb(0 0 0 / .45); opacity: 0; pointer-events: none; transition: opacity .25s; }
+.overlay.open { opacity: 1; pointer-events: auto; }
+.drawer { position: fixed; z-index: 90; top: 0; right: 0; bottom: 0; width: min(440px, 100%); background: var(--card); color: var(--fg); display: flex; flex-direction: column; transform: translateX(100%); visibility: hidden; transition: transform .3s, visibility .3s; box-shadow: var(--shadow-lg); padding-top: env(safe-area-inset-top, 0px); padding-bottom: env(safe-area-inset-bottom, 0px); }
+.drawer.open { transform: none; visibility: visible; }
+.d-head { display: flex; align-items: center; justify-content: space-between; padding: 16px max(16px, env(safe-area-inset-right, 0px)) 16px 20px; border-bottom: 1px solid var(--border); }
+.d-head h2 { margin: 0; text-align: left; font-size: 1.25rem; }
+.d-head small { color: var(--muted-fg); font-weight: 400; font-family: var(--font-body); font-size: .875rem; margin-left: 6px; }
+.icon-btn { width: 36px; height: 36px; border-radius: 8px; background: transparent; color: var(--muted-fg); display: flex; align-items: center; justify-content: center; flex: none; transition: background .2s, color .2s; }
+.icon-btn:hover { background: var(--muted); color: var(--fg); }
+.d-list { flex: 1; overflow-y: auto; padding: 4px max(16px, env(safe-area-inset-right, 0px)) 8px 20px; }
+.line { display: flex; gap: 12px; padding: 14px 0; border-bottom: 1px solid var(--border); }
+.line:last-child { border-bottom: 0; }
+.line img { width: 72px; height: 72px; border-radius: 10px; object-fit: cover; flex: none; background: var(--muted); }
+.line .info { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 8px; }
+.line .top { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
+.line .nm { font-family: var(--font-display); font-weight: 800; line-height: 1.25; }
+.line .unit { font-size: .8125rem; color: var(--muted-fg); }
+.del:hover { color: #d64545; background: hsl(0 70% 55% / .14); }
+.line .bot { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.qty { display: inline-flex; align-items: center; background: var(--primary-soft); border-radius: 8px; }
+.qty button { width: 32px; height: 32px; background: transparent; color: var(--primary); display: flex; align-items: center; justify-content: center; border-radius: 8px; transition: background .2s; }
+.qty button:hover { background: var(--primary-soft-hover); }
+.qty input { width: 44px; height: 32px; border: 0; background: transparent; text-align: center; font: inherit; font-weight: 700; color: var(--primary); font-variant-numeric: tabular-nums; -moz-appearance: textfield; appearance: textfield; padding: 0; }
+.qty input::-webkit-inner-spin-button, .qty input::-webkit-outer-spin-button { -webkit-appearance: none; margin: 0; }
+.sub-total { font-weight: 700; font-variant-numeric: tabular-nums; }
+.d-empty { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; text-align: center; padding: 32px 24px; color: var(--muted-fg); }
+.d-empty[hidden], .d-foot[hidden] { display: none; }
+.d-empty p { margin: 0; }
+.d-foot { border-top: 1px solid var(--border); padding: 16px max(16px, env(safe-area-inset-right, 0px)) 16px 20px; display: flex; flex-direction: column; gap: 12px; background: var(--card); }
+.d-total { display: flex; justify-content: space-between; align-items: baseline; font-size: 1.125rem; font-weight: 700; }
+.d-total b { color: var(--primary); font-size: 1.375rem; font-variant-numeric: tabular-nums; }
+.d-note { margin: 0; font-size: .8125rem; color: var(--muted-fg); text-align: center; }
+.wa-full { display: flex; align-items: center; justify-content: center; gap: 8px; background: var(--wa); color: #fff; padding: 14px; border-radius: 999px; font-weight: 700; transition: background .2s, box-shadow .2s; }
+.wa-full:hover { background: var(--wa-hover); box-shadow: var(--shadow-lg); }
+.tabs { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin: 0 0 32px; }
+.tab { display: inline-flex; align-items: center; gap: 8px; padding: 10px 20px; border-radius: 999px; background: var(--primary-soft); color: var(--primary); font-weight: 500; font-size: .9375rem; transition: background .2s, color .2s, box-shadow .2s; }
+.tab:hover { background: var(--primary-soft-hover); }
+.tab.on { background: var(--primary); color: var(--primary-fg); box-shadow: var(--shadow); }
+.tab small { font-size: .75rem; font-weight: 700; opacity: .75; font-variant-numeric: tabular-nums; }
+.cat-intro { max-width: 40rem; margin: 0 auto 32px; text-align: center; }
+.cat-intro[hidden], .cat-cta[hidden] { display: none; }
+.cat-intro .pill { margin-bottom: 12px; }
+.cat-intro h3 { font-family: var(--font-display); font-weight: 800; letter-spacing: -0.02em; font-size: clamp(1.25rem, 3.5vw, 1.625rem); margin: 0 0 8px; text-wrap: balance; }
+.cat-intro p { margin: 0; color: var(--muted-fg); line-height: 1.65; }
+.card.wide { grid-column: 1 / -1; width: 100%; max-width: 980px; justify-self: center; }
+.card.wide .body { display: flex; flex-direction: column; justify-content: center; gap: 0; padding: 20px; }
+.card.wide .row h3 { font-size: 1.5rem; }
+.card.wide .price { font-size: 1.5rem; }
+.card.wide .desc { font-size: .9375rem; }
+@media (min-width: 768px) {
+  .card.wide { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); }
+  .card.wide .media { aspect-ratio: auto; min-height: 380px; }
+  .card.wide .body { padding: 28px; }
+}
+.size { display: inline-flex; align-items: center; gap: 6px; margin: -6px 0 14px; font-size: .8125rem; font-weight: 500; color: var(--primary); }
+.incl { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 0 0 16px; }
+.incl-l { font-size: .75rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--muted-fg); margin-right: 2px; }
+.chip { padding: 4px 12px; border-radius: 999px; background: var(--primary-soft); color: var(--primary); font-size: .8125rem; font-weight: 500; }
+.tip { display: flex; gap: 12px; align-items: flex-start; padding: 14px 16px; margin: 0 0 18px; border-radius: 12px; background: var(--muted); border-left: 3px solid var(--primary); color: var(--fg); }
+.tip svg { color: var(--primary); }
+.tip b { display: block; font-size: .875rem; margin-bottom: 2px; }
+.tip p { margin: 0; font-size: .875rem; color: var(--muted-fg); line-height: 1.55; }
+.cat-cta { max-width: 980px; margin: 32px auto 0; padding: 24px; border-radius: 16px; background: var(--primary-soft); border: 1px solid color-mix(in srgb, var(--primary) 30%, transparent); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 24px; }
+.cat-cta > div { flex: 1 1 320px; min-width: 0; }
+.cat-cta b { font-family: var(--font-display); font-size: 1.125rem; }
+.cat-cta p { margin: 4px 0 0; color: var(--muted-fg); font-size: .9375rem; line-height: 1.55; }
+.cat-cta .wa-full { padding: 12px 22px; flex: none; }
+.cat-empty { max-width: 28rem; margin: 8px auto 0; padding: 40px 24px; text-align: center; border: 1.5px dashed var(--border); border-radius: 16px; color: var(--muted-fg); display: flex; flex-direction: column; align-items: center; gap: 10px; }
+.cat-empty[hidden] { display: none; }
+.cat-empty b { font-family: var(--font-display); font-size: 1.125rem; color: var(--fg); }
+.cat-empty p { margin: 0; }
+svg.i { width: 1em; height: 1em; flex: none; }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+
+</head><body>
+<header>
+  <div class="wrap">
+    <div class="brand">
+      <svg class="i" style="width:24px;height:24px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg>
+      Macetitas de Yeso
+    </div>
+    <button id="waTop" class="wa-btn" type="button" aria-label="Ver mi pedido">
+      <svg class="i" style="width:16px;height:16px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>
+      <span class="label">Hacer Pedido</span>
+      <span id="badge" class="badge" hidden>0</span>
+    </button>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="hero-bg" id="heroBg" aria-hidden="true"></div>
+    <div class="wrap">
+      <div class="hero-in">
+        <div class="pill">
+          <svg class="i" style="width:16px;height:16px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3Z"/></svg>
+          Hechos a mano con amor
+        </div>
+        <h1>Macetitas de <span>Yeso</span></h1>
+        <p class="lead">Dale un toque especial a cada rincón de tu hogar con nuestros maceteros artesanales.</p>
+        <ul class="perks">
+          <li>
+            <span class="ic"><svg class="i" style="width:16px;height:16px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41 13.42 20.58a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82Z"/><path d="M7 7h.01"/></svg></span>
+            <span>Lindo detalle decorativo desde <b>$1.000</b></span>
+          </li>
+          <li>
+            <span class="ic"><svg class="i" style="width:16px;height:16px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg></span>
+            <span>Maceteros artesanales perfectos para cactus y suculentas.</span>
+          </li>
+        </ul>
+        <a class="cta" href="#catalogo">
+          <svg class="i" style="width:16px;height:16px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          Ver Catálogo
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section id="catalogo" class="catalog">
+    <div class="wrap">
+      <h2>Nuestros Diseños</h2>
+      <p class="sub" id="sub"></p>
+      <div class="tabs" id="tabs" role="tablist" aria-label="Categorías"></div>
+      <div class="cat-intro" id="catIntro" hidden>
+        <span class="pill" id="introTag"></span>
+        <h3 id="introTitle"></h3>
+        <p id="introText"></p>
+      </div>
+      <div class="grid" id="grid"></div>
+      <div class="cat-cta" id="catCta" hidden>
+        <div><b id="ctaTitle"></b><p id="ctaText"></p></div>
+        <a id="ctaBtn" class="wa-full" target="_blank" rel="noopener noreferrer" href="#">
+          <svg class="i" style="width:20px;height:20px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>
+          <span id="ctaBtnText"></span>
+        </a>
+      </div>
+      <div class="cat-empty" id="catEmpty" hidden>
+        <svg class="i" style="width:36px;height:36px;color:var(--primary)" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3Z"/></svg>
+        <b id="catEmptyTitle"></b>
+        <p id="catEmptyText"></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="brand">
+      <svg class="i" style="width:20px;height:20px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg>
+      Macetitas de Yeso
+    </div>
+    <p>Maceteros artesanales hechos con amor 💚</p>
+    <a class="link" id="waFoot" target="_blank" rel="noopener noreferrer" href="#">
+      <svg class="i" style="width:16px;height:16px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>
+      Contáctanos por WhatsApp
+    </a>
+  </div>
+</footer>
+
+<button id="waFloat" class="float" type="button">
+  <svg class="i" style="width:20px;height:20px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>
+  <span id="floatText"></span>
+</button>
+
+<div id="overlay" class="overlay"></div>
+<aside id="drawer" class="drawer" role="dialog" aria-modal="true" aria-labelledby="dTitle">
+  <div class="d-head">
+    <h2 id="dTitle">Tu pedido<small id="dCount"></small></h2>
+    <button id="dClose" class="icon-btn" type="button" aria-label="Cerrar">
+      <svg class="i" style="width:20px;height:20px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+    </button>
+  </div>
+  <div id="dList" class="d-list"></div>
+  <div id="dEmpty" class="d-empty">
+    <svg class="i" style="width:40px;height:40px;color:var(--primary)" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+    <p>Aún no has agregado macetitas a tu pedido.</p>
+    <a id="dBrowse" class="cta" style="margin-top:4px" href="#catalogo">Ver Catálogo</a>
+  </div>
+  <div id="dFoot" class="d-foot">
+    <div class="d-total"><span>Total</span><b id="dTotal"></b></div>
+    <a id="dWa" class="wa-full" target="_blank" rel="noopener noreferrer" href="#">
+      <svg class="i" style="width:20px;height:20px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>
+      Enviar pedido por WhatsApp
+    </a>
+    <p class="d-note">Se abrirá WhatsApp con tu pedido listo para enviar.</p>
+  </div>
+</aside>
+
+<div id="toast" class="toast" hidden></div>
+
+<script>
+// ============================================
+// CATÁLOGO DE PRODUCTOS
+// Para agregar un producto: sube las fotos a products/ y copia un bloque.
+// ============================================
+const WHATSAPP_NUMBER = '56982894143';
+const PRICE = 1000;
+const products = [
+  { id: 'buho',    name: 'Búho',                 description: 'Macetero con forma de búho, perfecto para suculentas pequeñas.',            price: PRICE, images: ['products/buho-1.jpg', 'products/buho-2.jpg'] },
+  { id: 'rana',    name: 'Sapito con Carretilla', description: 'Simpático sapito con carretilla para plantar tus favoritas.',               price: PRICE, images: ['products/rana-1.jpg', 'products/rana-2.jpg'] },
+  { id: 'chancho', name: 'Chanchito',             description: 'Adorable chanchito macetero, ideal para darle vida a tu escritorio.',       price: PRICE, images: ['products/chancho-1.jpg', 'products/chancho-2.jpg'] },
+  { id: 'pez',     name: 'Pececito',              description: 'Original macetero con forma de pez para decorar cualquier rincón.',         price: PRICE, images: ['products/pez-1.jpg', 'products/pez-2.jpg'] },
+  { id: 'manos',   name: 'Manos Abiertas',        description: 'Elegantes manos abiertas, una pieza artística para tu hogar.',              price: PRICE, images: ['products/manos-1.jpg', 'products/manos-2.jpg'] },
+  { id: 'gato',    name: 'Gatito Dormilón',       description: 'Tierno gatito acurrucado, perfecto para amantes de los gatos.',             price: PRICE, images: ['products/gato-1.jpg', 'products/gato-2.jpg'] },
+  { id: 'calavera', name: 'Calavera',             description: 'Macetero con forma de calavera de diseño facetado, ideal para suculentas y cactus.', price: PRICE, images: ['products/calabera-1.jpg', 'products/calabera-2.jpg', 'products/calabera-3.jpg'] },
+  { id: 'gatomono', name: 'Gatito con Moño',      description: 'Gatito dormido con un lindo moño, ideal para suculentas y rincones con ternura.', price: PRICE, images: ['products/gatomono-1.jpg', 'products/gatomono-2.jpg', 'products/gatomono-3.jpg'] },
+  { id: 'hexagonal', name: 'Hexagonal',            description: 'Macetero geométrico de formas hexagonales, moderno y perfecto para suculentas.', price: PRICE, images: ['products/hexagonal-1.jpg', 'products/hexagonal-2.jpg', 'products/hexagonal-3.jpg'] },
+  { id: 'obeja', name: 'Obejita',                 description: 'Tierna obejita cubierta de flores, un macetero lleno de ternura para tus suculentas.', price: PRICE, images: ['products/obeja-1.jpg', 'products/obeja-2.jpg', 'products/obeja-3.jpg'] },
+  { id: 'perrito', name: 'Perrito',                description: 'Perrito sentado de carita tierna, un macetero simpático para suculentas y plantas pequeñas.', price: PRICE, images: ['products/perrito-1.jpg', 'products/perrito-2.jpg', 'products/perrito-3.jpg'] },
+  { id: 'tronco', name: 'Tronco',                  description: 'Macetero con textura de corteza de tronco, un toque rústico y natural para tus plantas.', price: PRICE, images: ['products/tronco-1.jpg', 'products/tronco-2.jpg', 'products/tronco-3.jpg'] },
+  { id: 'fondue-vaquita', category: 'fondue', featured: true, name: 'Vaquita Fondue', price: 5000,
+    description: 'Una idea propia: un fondue de yeso hecho a mano para disfrutar el chocolate en casa o donde tú quieras. Enciende la vela y tu chocolate se mantiene tibio y cremoso mientras sumerges tus frutas favoritas.',
+    includes: ['Figura de yeso', 'Pocillo', 'Velas'],
+    tip: 'Derrite el chocolate antes de verterlo en el pocillo. Así la vela solo lo mantiene tibio y el fondue funciona perfecto.',
+    images: ['products/fondue-1.jpg', 'products/fondue-2.jpg', 'products/fondue-3.jpg'] },
+];
+
+const fmt = (n) => '$' + n.toLocaleString('es-CL');
+
+// ============================================
+// CATEGORÍAS
+// Cada producto lleva `category: 'id'`. Si no la tiene, queda en 'minimalista'.
+// Para un producto Fondue agrega:  category: 'fondue'
+// ============================================
+const categories = [
+  { id: 'minimalista', name: 'Minimalista Yeso', sub: `Cada pieza es única — Todas a ${fmt(PRICE)} c/u` },
+  { id: 'fondue', name: 'Fondue', sub: 'Chocolate, frutas y una vela encendida',
+    intro: { tag: 'Idea propia', title: 'El fondue que llevas a cualquier mesa', text: 'Diseñamos este fondue de yeso para que disfrutes el chocolate en casa o donde gustes, con un detalle hecho a mano que se luce en cualquier mesa.' },
+    cta: { title: '¿Tienes una heladería o cafetería?', text: 'Buscamos negocios a los que les guste esta idea para implementarla juntos. Escríbenos y la conversamos.', btn: 'Conversemos por WhatsApp', msg: 'Hola, tengo una heladería/cafetería y me interesa implementar el fondue de yeso en mi negocio.' } },
+];
+products.forEach((p) => { p.category = p.category || 'minimalista'; });
+const cart = {};
+const shown = {};
+const $ = (s) => document.querySelector(s);
+const ICON = {
+  plus: '<svg class="i" style="width:16px;height:16px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M12 5v14"/></svg>',
+  minus: '<svg class="i" style="width:16px;height:16px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14"/></svg>',
+  left: '<svg class="i" style="width:16px;height:16px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>',
+  right: '<svg class="i" style="width:16px;height:16px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>',
+};
+
+function waUrl() {
+  const items = Object.entries(cart).filter(([, q]) => q > 0);
+  if (!items.length) return '';
+  const units = items.reduce((s, [, q]) => s + q, 0);
+  let msg = '¡Hola! 🌱 Me gustaría hacer un pedido:\n\n', total = 0;
+  for (const [id, q] of items) {
+    const p = products.find((x) => x.id === id); if (!p) continue;
+    total += p.price * q;
+    msg += `• ${p.name} x${q} — ${fmt(p.price * q)}\n`;
+  }
+  msg += `\nTotal: ${fmt(total)} (${units} unidad${units !== 1 ? 'es' : ''})\n\n¡Muchas gracias! 💚`;
+  return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`;
+}
+
+let toastTimer;
+function toast(t) {
+  const el = $('#toast'); el.textContent = t; el.hidden = false;
+  clearTimeout(toastTimer); toastTimer = setTimeout(() => { el.hidden = true; }, 2800);
+}
+
+function card(p) {
+  const el = document.createElement('article');
+  el.className = 'card' + (p.featured ? ' wide' : ''); el.dataset.id = p.id; shown[p.id] = 0;
+  el.innerHTML = `
+    <div class="media">
+      ${p.images.map((s, i) => `<img src="${s}" alt="${p.name} - vista ${i + 1}" loading="lazy" class="${i === 0 ? 'on' : ''}">`).join('')}
+      ${p.images.length > 1 ? `
+        <button class="nav prev" aria-label="Imagen anterior">${ICON.left}</button>
+        <button class="nav next" aria-label="Siguiente imagen">${ICON.right}</button>
+        <div class="dots">${p.images.map((_, i) => `<button class="dot ${i === 0 ? 'on' : ''}" data-i="${i}" aria-label="Ver imagen ${i + 1}"></button>`).join('')}</div>` : ''}
+      <div class="qty-badge" hidden></div>
+    </div>
+    <div class="body">
+      <div class="row"><h3>${p.name}</h3><span class="price">${fmt(p.price)}</span></div>
+      <p class="desc">${p.description}</p>
+      <div class="size"><svg class="i" style="width:16px;height:16px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.3 8.7 8.7 21.3a1 1 0 0 1-1.4 0l-4.6-4.6a1 1 0 0 1 0-1.4L15.3 2.7a1 1 0 0 1 1.4 0l4.6 4.6a1 1 0 0 1 0 1.4Z"/><path d="m7.5 10.5 2 2M10.5 7.5l2 2M13.5 4.5l2 2M4.5 13.5l2 2"/></svg>Figura de ${p.size || '10 a 12 cm'} aprox.</div>
+      ${p.includes ? `<div class="incl"><span class="incl-l">Incluye</span>${p.includes.map((x) => `<span class="chip">${x}</span>`).join('')}</div>` : ''}
+      ${p.tip ? `<div class="tip"><svg class="i" style="width:20px;height:20px;margin-top:2px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6M10 22h4"/></svg><div><b>Sugerencia de preparación</b><p>${p.tip}</p></div></div>` : ''}
+      <div class="ctrl"></div>
+    </div>`;
+  const go = (i) => {
+    const n = p.images.length; shown[p.id] = (i + n) % n;
+    el.querySelectorAll('.media img').forEach((im, k) => im.classList.toggle('on', k === shown[p.id]));
+    el.querySelectorAll('.dot').forEach((d, k) => d.classList.toggle('on', k === shown[p.id]));
+  };
+  el.querySelector('.prev')?.addEventListener('click', () => go(shown[p.id] - 1));
+  el.querySelector('.next')?.addEventListener('click', () => go(shown[p.id] + 1));
+  el.querySelectorAll('.dot').forEach((d) => d.addEventListener('click', () => go(+d.dataset.i)));
+  el.querySelector('.ctrl').addEventListener('click', (e) => {
+    const b = e.target.closest('button'); if (!b) return;
+    cart[p.id] = Math.max(0, (cart[p.id] || 0) + (b.dataset.act === 'add' ? 1 : -1));
+    if (!cart[p.id]) delete cart[p.id];
+    render();
+  });
+  return el;
+}
+
+function render() {
+  let total = 0;
+  products.forEach((p) => {
+    const el = document.querySelector(`.card[data-id="${p.id}"]`), q = cart[p.id] || 0; total += q;
+    const b = el.querySelector('.qty-badge'); b.hidden = !q; b.textContent = q;
+    el.querySelector('.ctrl').innerHTML = q === 0
+      ? `<button class="add" data-act="add">${ICON.plus} Agregar al pedido</button>`
+      : `<div class="stepper"><button data-act="rem" aria-label="Quitar uno">${ICON.minus}</button><b>${q}</b><button data-act="add" aria-label="Agregar uno más">${ICON.plus}</button></div>`;
+  });
+  $('#badge').hidden = !total; $('#badge').textContent = total;
+  $('#waFloat').classList.toggle('show', total > 0 && !drawerOpen);
+  $('#floatText').textContent = `Ver mi pedido (${total})`;
+  renderDrawer();
+}
+
+// ---------- Panel "Tu pedido" ----------
+let drawerOpen = false;
+const drawer = $('#drawer'), overlay = $('#overlay');
+const TRASH = '<svg class="i" style="width:18px;height:18px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M8 6V4h8v2M19 6l-1 14H6L5 6M10 11v6M14 11v6"/></svg>';
+
+function setQty(id, q) {
+  if (!(q > 0)) delete cart[id]; else cart[id] = Math.min(99, Math.floor(q));
+  render();
+}
+
+function renderDrawer() {
+  const ids = Object.keys(cart);
+  let sum = 0, units = 0;
+  $('#dList').innerHTML = ids.map((id) => {
+    const p = products.find((x) => x.id === id), q = cart[id];
+    sum += p.price * q; units += q;
+    return `<div class="line" data-id="${id}">
+      <img src="${p.images[0]}" alt="${p.name}">
+      <div class="info">
+        <div class="top">
+          <div><div class="nm">${p.name}</div><div class="unit">${fmt(p.price)} c/u</div></div>
+          <button class="icon-btn del" data-act="del" type="button" aria-label="Eliminar ${p.name}">${TRASH}</button>
+        </div>
+        <div class="bot">
+          <div class="qty">
+            <button type="button" data-act="rem" aria-label="Quitar uno">${ICON.minus}</button>
+            <input type="number" inputmode="numeric" min="0" max="99" value="${q}" aria-label="Cantidad de ${p.name}">
+            <button type="button" data-act="add" aria-label="Agregar uno más">${ICON.plus}</button>
+          </div>
+          <span class="sub-total">${fmt(p.price * q)}</span>
+        </div>
+      </div>
+    </div>`;
+  }).join('');
+  $('#dList').hidden = !ids.length;
+  $('#dEmpty').hidden = ids.length > 0;
+  $('#dFoot').hidden = !ids.length;
+  $('#dCount').textContent = ids.length ? `${units} ${units === 1 ? 'unidad' : 'unidades'}` : '';
+  $('#dTotal').textContent = fmt(sum);
+  if (ids.length) $('#dWa').href = waUrl();
+}
+
+function openDrawer() {
+  drawerOpen = true; renderDrawer();
+  drawer.classList.add('open'); overlay.classList.add('open');
+  $('#waFloat').classList.remove('show');
+  setTimeout(() => $('#dClose').focus(), 50);
+}
+function closeDrawer() {
+  drawerOpen = false;
+  drawer.classList.remove('open'); overlay.classList.remove('open');
+  $('#waFloat').classList.toggle('show', Object.keys(cart).length > 0);
+}
+$('#waTop').addEventListener('click', openDrawer);
+$('#waFloat').addEventListener('click', openDrawer);
+$('#dClose').addEventListener('click', closeDrawer);
+$('#dBrowse').addEventListener('click', closeDrawer);
+overlay.addEventListener('click', closeDrawer);
+document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && drawerOpen) closeDrawer(); });
+$('#dList').addEventListener('click', (e) => {
+  const b = e.target.closest('button[data-act]'); if (!b) return;
+  const id = b.closest('.line').dataset.id, q = cart[id] || 0;
+  setQty(id, b.dataset.act === 'del' ? 0 : q + (b.dataset.act === 'add' ? 1 : -1));
+});
+$('#dList').addEventListener('change', (e) => {
+  if (!e.target.matches('input')) return;
+  const id = e.target.closest('.line').dataset.id, v = parseInt(e.target.value, 10);
+  if (Number.isNaN(v)) { renderDrawer(); return; }
+  if (v > 99) toast('El máximo por producto es 99');
+  setQty(id, v);
+});
+
+$('#waFoot').href = `https://wa.me/${WHATSAPP_NUMBER}`;
+const grid = $('#grid');
+products.forEach((p) => grid.appendChild(card(p)));
+
+// ---------- Pestañas de categorías ----------
+function setCategory(id) {
+  const cat = categories.find((c) => c.id === id) || categories[0];
+  $('#sub').textContent = cat.sub;
+  let n = 0;
+  products.forEach((p) => {
+    const show = p.category === cat.id;
+    document.querySelector(`.card[data-id="${p.id}"]`).hidden = !show;
+    if (show) n++;
+  });
+  const it = cat.intro, cta = cat.cta;
+  $('#catIntro').hidden = !it;
+  if (it) { $('#introTag').textContent = it.tag; $('#introTitle').textContent = it.title; $('#introText').textContent = it.text; }
+  $('#catCta').hidden = !cta;
+  if (cta) {
+    $('#ctaTitle').textContent = cta.title; $('#ctaText').textContent = cta.text; $('#ctaBtnText').textContent = cta.btn;
+    $('#ctaBtn').href = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(cta.msg)}`;
+  }
+  $('#catEmpty').hidden = n > 0;
+  $('#catEmptyTitle').textContent = cat.emptyTitle || '';
+  $('#catEmptyText').textContent = cat.emptyText || '';
+  document.querySelectorAll('.tab').forEach((t) => {
+    const on = t.dataset.cat === cat.id;
+    t.classList.toggle('on', on); t.setAttribute('aria-selected', on);
+  });
+}
+$('#tabs').innerHTML = categories.map((c) => {
+  const n = products.filter((p) => p.category === c.id).length;
+  return `<button class="tab" type="button" role="tab" data-cat="${c.id}">${c.name}<small>${n}</small></button>`;
+}).join('');
+$('#tabs').addEventListener('click', (e) => {
+  const t = e.target.closest('.tab'); if (t) setCategory(t.dataset.cat);
+});
+setCategory(categories[0].id);
+render();
+
+// ---------- Fondo de portada: fotos de los productos pasando ----------
+(function heroSlides() {
+  const box = $('#heroBg');
+  const imgs = products.map((p) => {
+    const im = document.createElement('img');
+    im.src = p.images[0]; im.alt = ''; im.decoding = 'async';
+    box.appendChild(im); return im;
+  });
+  let i = 0;
+  imgs[0].classList.add('on');
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  setInterval(() => {
+    imgs[i].classList.remove('on');
+    i = (i + 1) % imgs.length;
+    imgs[i].classList.add('on');
+  }, 4500);
+})();
+</script>
+
+</body></html>
